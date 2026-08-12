@@ -1,0 +1,12 @@
+#welcome {
+    text-align: center;
+    padding: 3rem 1rem;
+  }
+  .flex-container {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .flex-container article {
+    width: 30%;
+  }
